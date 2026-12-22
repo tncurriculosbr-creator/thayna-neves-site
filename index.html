@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thayna Neves — Currículos e LinkedIn</title>
+  <style>
+    :root {
+      --navy: #102D49;
+      --navy-dark: #0A1E32;
+      --orange: #F39808;
+      --orange-soft: #FEF3E2;
+      --bg: #F6F8FA;
+      --surface: #FFFFFF;
+      --text: #1F2937;
+      --muted: #5B6775;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .brand { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.2px; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.92rem; }
+    .nav-links a { color: #E2E8F0; text-decoration: none; }
+    .nav-links a:hover { color: var(--orange); }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark), var(--navy));
+      color: #fff;
+      padding: 64px 0 56px;
+    }
+    .hero h1 { font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.15; margin-bottom: 14px; }
+    .hero h1 em { color: var(--orange); font-style: normal; }
+    .hero p { color: #DCE6F0; max-width: 640px; font-size: 1.05rem; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--navy-dark);
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1.5px solid rgba(255,255,255,0.4);
+      margin-left: 10px;
+    }
+
+    section { padding: 56px 0; }
+    h2 { font-size: 1.65rem; color: var(--navy); margin-bottom: 8px; }
+    .section-sub { color: var(--muted); margin-bottom: 28px; }
+
+    /* Carrossel horizontal de imagens */
+    .carousel-wrap { position: relative; }
+    .carousel-track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding-bottom: 10px;
+      scrollbar-width: thin;
+    }
+    .slide {
+      flex: 0 0 280px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .slide-img {
+      height: 165px;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 16px;
+      text-align: center;
+      border-bottom: 4px solid var(--orange);
+    }
+    .slide-caption { padding: 14px; font-size: 0.92rem; color: var(--text); }
+    .carousel-controls { display: flex; gap: 10px; margin-top: 14px; }
+    .ctrl-btn {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .ctrl-btn:hover { background: var(--orange); color: var(--navy-dark); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .price { font-size: 1.6rem; font-weight: 800; color: var(--navy); margin: 10px 0; }
+    .badge {
+      display: inline-block;
+      background: var(--orange-soft);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .ebook-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: 16px;
+      padding: 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .note {
+      margin-top: 18px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer {
+      background: var(--navy-dark);
+      color: #CBD5E1;
+      text-align: center;
+      padding: 24px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Thayna Neves <span>|</span></div>
+      <nav class="nav-links">
+        <a href="#sobre">Quem sou eu</a>
+        <a href="#aprovacoes">Aprovações</a>
+        <a href="#pacotes">Pacotes</a>
+        <a href="#feedbacks">Feedbacks</a>
+        <a href="#ebook">E-book grátis</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Mais de 11 anos em RH • Currículos do zero</div>
+      <h1>Currículos e LinkedIn feitos com <em>escuta real</em>, não com texto genérico.</h1>
+      <p>Sou Thayna Neves. Construo o currículo de cada cliente do zero após conversa individual no WhatsApp, com foco em clareza, leitura ATS e coerência profissional.</p>
+      <a class="btn" id="cta-whatsapp" href="#pacotes">Ver pacotes</a>
+      <a class="btn btn-outline" href="#ebook">Baixar e-book grátis</a>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <div class="container">
+      <h2>Quem sou eu &amp; minha história</h2>
+      <p class="section-sub">Formada em Gestão de Recursos Humanos, com trajetória de São Paulo a Pernambuco e atuação independente desde 2021.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Minha trajetória</h3>
+          <p>Comecei na base operacional e de RH, passei por processos reais de seleção e hoje atendo candidatos do primeiro emprego a especialistas — sempre ouvindo o que a pessoa realmente faz no dia a dia.</p>
+        </div>
+        <div class="card">
+          <h3>Reportagens e aparições</h3>
+          <p>[Inserir aqui o link e o resumo da reportagem em que você apareceu — apenas dados verificados.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aprovacoes">
+    <div class="container">
+      <h2>Empresas onde currículos que eu montei foram aprovados</h2>
+      <p class="section-sub">Arraste para o lado ou use as setas para navegar pelo carrossel de imagens.</p>
+
+      <div class="carousel-wrap">
+        <div class="carousel-track" id="carousel-track">
+          <div class="slide">
+            <div class="slide-img">Imagem / Logo 01<br/>[Substituir]</div>
+            <div class="slide-caption"><strong>Empresa 1</strong> — Aprovação em processo seletivo (editar).</div>
+          </div>
+          <div class="slide">
+            <div class="slide-img">Imagem / Logo 02<br/>[Substituir]</div>
+            <div class="slide-caption"><strong>Empresa 2</strong> — Aprovação em processo seletivo (editar).</div>
+          </div>
+          <div class="slide">
+            <div class="slide-img">Imagem / Logo 03<br/>[Substituir]</div>
+            <div class="slide-caption"><strong>Empresa 3</strong> — Aprovação em processo seletivo (editar).</div>
+          </div>
+          <div class="slide">
+            <div class="slide-img">Imagem / Logo 04<br/>[Substituir]</div>
+            <div class="slide-caption"><strong>Empresa 4</strong> — Aprovação em processo seletivo (editar).</div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="ctrl-btn" type="button" aria-label="Slide anterior" onclick="moveSlide(-1)">←</button>
+          <button class="ctrl-btn" type="button" aria-label="Próximo slide" onclick="moveSlide(1)">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pacotes">
+    <div class="container">
+      <h2>Pacotes (Fase 1 — Lançamento)</h2>
+      <p class="section-sub">Prazo padrão de 5 dias úteis após entrevista e até 7 dias corridos para ajustes.</p>
+      <div class="grid-4">
+        <div class="card">
+          <span class="badge">1º Emprego / Aprendiz</span>
+          <h3>Essencial</h3>
+          <div class="price">R$ 10</div>
+          <p>Currículo do zero em Word e PDF + script de envio.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Experiência</span>
+          <h3>Bronze</h3>
+          <div class="price">R$ 21</div>
+          <p>Currículo estratégico do zero + carta de apresentação.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Destaque</span>
+          <h3>Prata</h3>
+          <div class="price">R$ 35</div>
+          <p>Currículo + otimização de LinkedIn após aprovação do CV.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Completo</span>
+          <h3>Ouro</h3>
+          <div class="price">R$ 50</div>
+          <p>Currículo, LinkedIn, carta, adaptação para 1 vaga e bônus.</p>
+        </div>
+      </div>
+      <p class="note">A elaboração do currículo melhora a apresentação do candidato, mas não garante contratação.</p>
+    </div>
+  </section>
+
+  <section id="feedbacks">
+    <div class="container">
+      <h2>Feedbacks de clientes</h2>
+      <p class="section-sub">Adicione aqui apenas depoimentos reais autorizados por clientes.</p>
+      <div class="grid-2">
+        <div class="card">
+          <p>“[Depoimento real 1 — inserir após o primeiro ciclo de entregas.]”</p>
+          <p class="note"><strong>Nome / Área</strong></p>
+        </div>
+        <div class="card">
+          <p>“[Depoimento real 2 — inserir após o primeiro ciclo de entregas.]”</p>
+          <p class="note"><strong>Nome / Área</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ebook">
+    <div class="container">
+      <div class="ebook-box">
+        <div>
+          <span class="badge">Material gratuito</span>
+          <h2 style="color:#fff;">E-book gratuito de carreira</h2>
+          <p style="color:#DCE6F0; max-width:540px;">[Coloque aqui o título do seu e-book gratuito e o link direto do arquivo quando estiver pronto.]</p>
+        </div>
+        <a class="btn" id="ebook-link" href="#ebook">Baixar e-book</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">Thayna Neves — Atendimento individual por WhatsApp.</div>
+  </footer>
+
+  <script>
+    const TN_CONFIG = {
+      whatsappNumber: "5581999999999",
+      ebookDirectUrl: ""
+    };
+
+    const cta = document.getElementById("cta-whatsapp");
+    cta.href = `https://wa.me/${TN_CONFIG.whatsappNumber}?text=${encodeURIComponent("Olá, Thayna! Quero saber mais sobre os pacotes de currículo.")}`;
+
+    const ebookBtn = document.getElementById("ebook-link");
+    if (TN_CONFIG.ebookDirectUrl) {
+      ebookBtn.href = TN_CONFIG.ebookDirectUrl;
+      ebookBtn.target = "_blank";
+      ebookBtn.rel = "noopener noreferrer";
+    }
+
+    function moveSlide(direction) {
+      const track = document.getElementById("carousel-track");
+      const slideWidth = 296;
+      track.scrollBy({ left: direction * slideWidth, behavior: "smooth" });
+    }
+  </script>
+</body>
+</html>
